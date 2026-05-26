@@ -1,0 +1,434 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MENU */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 60px;
+
+    background-color: white;
+}
+
+/* LOGO */
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo i{
+    color: green;
+    font-size: 28px;
+}
+
+.logo h2{
+    font-size: 20px;
+}
+
+.logo p{
+    font-size: 12px;
+    color: gray;
+}
+
+/* MENU LINKS */
+nav{
+    display: flex;
+    gap: 30px;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: green;
+}
+
+.banner1{
+    width: 100%;
+    height: 90vh;
+
+    background-image: url("../images/banner1.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+}
+
+    
+    
+
+/* DESTAQUES */
+.destaques{
+    padding: 60px;
+}
+
+.destaques h2{
+    font-size: 35px;
+}
+
+/* CARDS */
+.cards{
+  
+    display: flex;
+
+    gap: 60px;
+
+    justify-content: left;
+    margin-top: 50px;
+
+
+    
+}
+
+/* CARD */
+.card{
+    width: 30%;
+
+    background-color: rgb(255, 255, 255);
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    
+    
+}
+
+/* IMAGEM DOS CARDS */
+.card img{
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+    
+}
+
+/* CONTEÚDO CARD */
+.card h3{
+    padding: 15px 15px 5px;
+}
+
+.card p{
+    padding: 0 15px 15px;
+
+    color: gray;
+}
+
+
+
+
+/* POR QUE VISITAR */
+.visitar{
+    padding: 80px;
+
+    background-color: #f5f5f5;
+
+    text-align: left;
+    
+    
+    
+    
+}
+
+.visitar h2{
+    font-size: 35px;
+
+    margin-bottom: 40px;
+    
+}
+
+/* MOTIVOS */
+.motivos{
+    display: flex;
+
+    justify-content: left;
+
+    gap: 200px;
+
+    flex-wrap: wrap;
+    
+    
+}
+
+
+/* ÍCONES */
+.motivo i{
+    font-size: 40px;
+
+    color: green;
+
+    margin-bottom: 15px;
+    margin-top: 50px;
+    
+
+}
+
+.motivo h3{
+    margin-bottom: 10px;
+    
+}
+
+
+
+/* TÍTULO DA PÁGINA */
+.titulo-pagina{
+    padding: 80px 60px 40px;
+
+    text-align: center;
+}
+
+.titulo-pagina h1{
+    font-size: 45px;
+
+    margin-bottom: 20px;
+}
+
+.titulo-pagina p{
+    color: gray;
+
+    font-size: 18px;
+}
+
+/* PONTOS TURÍSTICOS */
+.pontos{
+    padding: 20px 60px 80px;
+
+}
+
+.banner2{
+    width: 100%;
+    height: 90vh;
+
+    background-image: url("../images/banner2.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+}
+
+
+
+/* cada ponto*/
+.ponto{
+    display: flex;
+
+    align-items: center;
+
+    gap: 40px;
+
+    margin-bottom: 50px;
+
+    background-color: white;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* imagem */
+.ponto img{
+    width: 30%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+/* texto */
+.texto-ponto h2{
+    margin-bottom: 15px;
+}
+
+.texto-ponto p{
+    color: gray;
+
+    margin-bottom: 20px;
+}
+
+/* botao*/
+.texto-ponto button{
+    padding: 12px 20px;
+
+    border: none;
+
+    background-color: green;
+
+    color: white;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+
+
+/* CONTATO */
+.contato{
+    display: flex;
+
+    justify-content: center;
+
+    gap: 50px;
+
+    padding: 60px;
+
+    flex-wrap: wrap;
+}
+
+.banner3{
+    width: 100%;
+    height: 90vh;
+
+    background-image: url("../images/banner3.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+}
+/* formulário */
+.formulario{
+    width: 40%;
+
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.formulario h2{
+    margin-bottom: 20px;
+}
+
+/* INPUTS */
+form{
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+input,
+textarea{
+    padding: 15px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+}
+
+textarea{
+    height: 150px;
+
+    resize: none;
+}
+
+/* BOTÃO */
+form button{
+    padding: 15px;
+
+    border: none;
+
+    background-color: green;
+
+    color: white;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+/* informações */
+.info-contato{
+    width: 350px;
+
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.info-contato h2{
+    margin-bottom: 20px;
+}
+
+.info-contato p{
+    margin-bottom: 20px;
+
+    color: gray;
+}
+
+.info-contato i{
+    color: green;
+
+    margin-right: 10px;
+}
+
+/* redes */
+.redes{
+    display: flex;
+
+    gap: 20px;
+
+    font-size: 28px;
+
+    margin-top: 20px;
+}
+
+.redes i{
+    cursor: pointer;
+}
+
